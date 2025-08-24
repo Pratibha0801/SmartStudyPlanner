@@ -1,0 +1,131 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* === Layout Containers === */
+  .dashboard-container {
+    @apply min-h-screen p-6 bg-gray-50 text-gray-900 dark:bg-gray-900 dark:text-white;
+  }
+
+  .header-container {
+    @apply flex justify-between items-center mb-6 flex-wrap gap-2;
+  }
+
+  /* === Typography === */
+  .header-title {
+    @apply text-4xl font-extrabold bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 text-transparent bg-clip-text drop-shadow-md;
+  }
+
+  .total-study-time {
+    @apply text-2xl font-bold mb-6 flex items-center gap-2 text-gray-900 dark:text-white;
+  }
+
+  /* === Theme & Filter Buttons === */
+  .toggle-theme-btn {
+    @apply bg-black text-white px-4 py-2 rounded hover:opacity-90 transition duration-200 whitespace-nowrap;
+  }
+
+  .filter-container {
+    @apply flex flex-wrap gap-4 mb-6;
+  }
+
+  /* === Reusable Utilities === */
+  .btn {
+    @apply text-white px-4 py-2 rounded-md font-medium transition duration-200;
+  }
+
+  .card {
+    @apply bg-white dark:bg-gray-800 p-4 rounded-xl border border-gray-300 dark:border-gray-700 shadow transition duration-200;
+  }
+
+  .form-field {
+    @apply p-2 border border-gray-300 rounded-md text-gray-900 dark:text-white 
+           dark:bg-gray-800 dark:border-gray-600 
+           focus:outline-none focus:ring-2 focus:ring-blue-400;
+  }
+
+  /* === Subject Section === */
+  .subject-card {
+    @apply card hover:shadow-lg;
+  }
+
+  .subject-title {
+    @apply text-xl font-semibold mb-1 text-gray-900 dark:text-white;
+  }
+
+  .subject-actions {
+    @apply flex gap-2 mt-3;
+  }
+
+  .btn-edit {
+    @apply btn bg-blue-500 hover:bg-blue-600;
+  }
+
+  .btn-delete {
+    @apply btn bg-rose-500 hover:bg-rose-600;
+  }
+
+  /* === Session Section === */
+  .session-card {
+    @apply card hover:shadow-md;
+  }
+
+  .session-title {
+    @apply text-lg font-semibold text-gray-900 dark:text-white;
+  }
+
+  .session-date {
+    @apply text-sm text-gray-500 dark:text-gray-400;
+  }
+
+  /* === Forms === */
+  .subject-form,
+  .session-form {
+    @apply grid gap-4 mb-10;
+  }
+
+  .subject-form {
+    @apply md:grid-cols-3;
+  }
+
+  .session-form {
+    @apply md:grid-cols-4 mb-8;
+  }
+
+  .form-input,
+  .form-select {
+    @apply form-field;
+  }
+
+  .btn-submit,
+  .btn-session {
+    @apply btn bg-blue-500 hover:bg-blue-600;
+  }
+
+  /* === Chart Section === */
+  .chart-section {
+    @apply card mb-10;
+  }
+
+  .chart-heading {
+    @apply text-xl font-semibold mb-3 text-gray-900 dark:text-white;
+  }
+
+  /* === Logout === */
+  .btn-logout {
+    @apply btn bg-red-500 hover:bg-red-600;
+  }
+
+  .achievement-badge {
+    @apply mb-6 text-lg font-semibold text-yellow-500 dark:text-yellow-300;
+  }
+
+  /* === Accessibility Enhancements === */
+  @media (prefers-reduced-motion: reduce) {
+    * {
+      transition: none !important;
+      animation: none !important;
+    }
+  }
+}
